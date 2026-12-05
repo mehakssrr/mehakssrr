@@ -222,8 +222,7 @@ Explainable ward-ranking tool for **EV charging stations in Chandigarh** with ad
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mehakssrr&show_icons=true&hide_border=true&bg_color=0b0124&title_color=c4b5fd&text_color=e9d5ff&icon_color=22d3ee&ring_color=a78bfa" alt="Mehak's GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehakssrr&layout=compact&hide_border=true&bg_color=0b0124&title_color=c4b5fd&text_color=e9d5ff" alt="Top languages"/>
+<img src="https://ghchart.rshah.org/a78bfa/mehakssrr" width="95%" alt="Mehak's contribution graph"/>
 
 <img src="https://streak-stats.demolab.com?user=mehakssrr&hide_border=true&background=0b0124&ring=a78bfa&fire=f472b6&currStreakLabel=22d3ee&sideLabels=c4b5fd&currStreakNum=e9d5ff&sideNums=e9d5ff&dates=a78bfa" alt="Mehak's GitHub streak"/>
 
