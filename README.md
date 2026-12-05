@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Mehak Sharma - AI and ML Explorer"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/banner.svg" width="100%" alt="Mehak Sharma - AI and ML Explorer"/>
 
 <a href="https://github.com/mehakssrr">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=A5F3FC&center=true&vCenter=true&width=780&lines=%F0%9F%8C%8C+Exploring+the+universe+of+intelligent+systems;Generative+AI+%C2%B7+AI+Agents+%C2%B7+Prompt+Engineering;Team+Lead+%40+UptoSkills+%E2%80%94+AI+Interview+Platform;Open+to+AI%2FML+internships+and+collaborations" alt="Typing animation"/>
@@ -19,7 +19,7 @@
 
 <br/>
 
-<img src="assets/h-about.svg" width="100%" alt="Captain's Log - About me"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-about.svg" width="100%" alt="Captain's Log - About me"/>
 
 <table>
 <tr>
@@ -53,7 +53,7 @@
 
 <br/>
 
-<img src="assets/h-exp.svg" width="100%" alt="Mission Control - Experience"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-exp.svg" width="100%" alt="Mission Control - Experience"/>
 
 | 🛸 Role | 🌠 Organization | 🔭 Mission focus |
 |:--|:--|:--|
@@ -65,7 +65,7 @@
 
 <br/>
 
-<img src="assets/h-projects.svg" width="100%" alt="Launched Projects"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-projects.svg" width="100%" alt="Launched Projects"/>
 
 <table>
 <tr>
@@ -159,7 +159,7 @@ Explainable ward-ranking tool for **EV charging stations in Chandigarh** with ad
 
 <br/>
 
-<img src="assets/h-stack.svg" width="100%" alt="Spacecraft Tech Stack"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-stack.svg" width="100%" alt="Spacecraft Tech Stack"/>
 
 <div align="center">
 
@@ -186,7 +186,7 @@ Explainable ward-ranking tool for **EV charging stations in Chandigarh** with ad
 
 <br/>
 
-<img src="assets/h-certs.svg" width="100%" alt="Badges Earned - Certifications"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-certs.svg" width="100%" alt="Badges Earned - Certifications"/>
 
 <details>
 <summary><b>🏅 Open the badge collection</b></summary>
@@ -218,7 +218,7 @@ Explainable ward-ranking tool for **EV charging stations in Chandigarh** with ad
 
 <br/>
 
-<img src="assets/h-stats.svg" width="100%" alt="Flight Stats - GitHub activity"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-stats.svg" width="100%" alt="Flight Stats - GitHub activity"/>
 
 <div align="center">
 
@@ -231,7 +231,7 @@ Explainable ward-ranking tool for **EV charging stations in Chandigarh** with ad
 
 <br/>
 
-<img src="assets/h-connect.svg" width="100%" alt="Open Comms Channel - Let's connect"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/h-connect.svg" width="100%" alt="Open Comms Channel - Let's connect"/>
 
 <div align="center">
 
@@ -240,6 +240,6 @@ Explainable ward-ranking tool for **EV charging stations in Chandigarh** with ad
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehak-sharma-80835b377)
 [![Gmail](https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehak.ssrr@gmail.com)
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting my galaxy"/>
+<img src="https://raw.githubusercontent.com/mehakssrr/mehakssrr/main/footer.svg" width="100%" alt="Thanks for visiting my galaxy"/>
 
 </div>
