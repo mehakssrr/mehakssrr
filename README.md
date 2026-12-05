@@ -45,7 +45,7 @@
 | 🌍 **Base** | Chandigarh, India |
 | 🗣️ **Languages** | English · Hindi · German |
 | 🏅 **Badges** | 20+ AI/ML certifications |
-| 📡 **Status** | Open to internships |
+| 📡 **Status** | Open to internships and Jobs |
 
 </td>
 </tr>
